@@ -156,8 +156,6 @@ In this part, we will provide you with the Mininet topology, part2.py, to setup 
 
 ![image](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/94433515/72d94248-d68f-498e-bc74-565a3f0faf18)
 
-
-
 # Configuraciones
 
 ![image](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/94433515/d87c4015-fb7a-4e2f-b74e-c1e5e8f85c52)
