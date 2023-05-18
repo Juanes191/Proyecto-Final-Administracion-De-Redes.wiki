@@ -176,16 +176,15 @@ In this part, we will provide you with the Mininet topology, part2.py, to setup 
 
 # Acta de Reunión
 
-‌5 de mayo 2023: Se reunieron Juan Esteban Y Juan Sebastián para revisar el trabajo y plantear el trabajo, donde decidimos trabajar de manera independiente para poder encontrar las fallas y faltas en las configuraciones del laboratorio anterior.
+‌29 de abril 2023: Se reunieron Juan Esteban Y Juan Sebastián para revisar el archivo donde se encontraba todo lo que sé pedía respecto al proyecto para definir los roles a lo largo del proyecto teniendo presente que iba a hacer cada uno.
 
-7 de mayo de 2023: Se reunieron Juan Esteban Y Juan Sebastián para avisar y poder comenzar a dar solución a las diferentes configuraciones en las que teníamos las respectivas fallas o problemas.
+6 de mayo de 2023: Se reunieron Juan Esteban Y Juan Sebastián para comentar como estaban los avances de las tareas establecidas la reunión anterior y generamos un docs donde guardamos la información que íbamos recopilando para la Wiki.
 
-8 de mayo de 2023: Se reunieron Juan Esteban Y Juan Sebastián para dar inicio a lo pedido con respecto al laboratorio 3 ya teniendo solucionado los problemas de configuración de laboratorio pasado.
+13 de mayo de 2023: Se reunieron Juan Esteban Y Juan Sebastián para mostrar los últimos avances generados en la semana.
 
-12 de mayo de 2023: Se reunieron Juan Esteban Y Juan Sebastián para tratar de solucionar un problema que se nos generó al tratar de configurar el protocolo de red IPSec.
+17 de mayo de 2023: Se reunieron Juan Esteban Y Juan Sebastián para crear la Wiki y adjuntar la información y avances que llevábamos del proyecto de la emulación además del escrito.
 
-13 de mayo de 2023: Se reunieron Juan Esteban Y Juan Sebastián para realizar el video y su respectiva wiki e igualmente dar solución al problema con IPSec.
-
+18 de mayo de 2023: Se reunieron Juan Esteban Y Juan Sebastián para terminar la Wiki.
 
 ## Roles ##
 
