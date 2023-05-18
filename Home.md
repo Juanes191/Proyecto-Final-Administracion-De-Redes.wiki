@@ -224,3 +224,7 @@ En resumen, este proyecto representó una oportunidad valiosa para adquirir cono
 [2] Gitlab.cs.washington.edu, "Mininet Environment - CSEP 561," [Online]. Available: https://gitlab.cs.washington.edu/561p-course-staff/mininet-environment. [Accessed: May 14, 2023].
 
 [3] Noxrepo.github.io, "POX Documentation," [Online]. Available: https://noxrepo.github.io/pox-doc/html/. [Accessed: May 15, 2023]
+
+[4] Mininet.org, "Mininet Walkthrough - Interact with Hosts and Switches," [Online]. Disponible: http://mininet.org/walkthrough/#interact-with-hosts-and-switches. [Accedido: 16 de mayo de 2023].
+
+[5]Mininet GitHub, "Introduction to Mininet - Naming," [Online]. Disponible: https://github.com/mininet/mininet/wiki/Introduction-to-Mininet#naming. [Accedido: 15 de mayo de 2023].
