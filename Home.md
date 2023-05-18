@@ -1,0 +1,49 @@
+Welcome to the Proyecto-Final-Administracion-De-Redes wiki!
+
+### By Juan Esteban Villalobos, Juan Sebastián Viracachá
+
+## ARCHIVO 
+
+[SOLUCIÓN PACKET TRACER](https://unisabanaedu-my.sharepoint.com/:u:/g/personal/juanvirsu_unisabana_edu_co/EWwEm8Clft9Oj9wEPvKyS8QB28sPAQEJqDlMTaSE9v-FIw?e=NBO4WB)
+
+## VIDEO 
+[VIDEO SOLUCIÓN](https://youtu.be/yx4aH-78In4)
+
+# Parte 1 Elaboracion Escrito
+
+
+# Parte 2 Emulacion Red Empresarial En Mininet
+
+# Configuraciones
+
+# Resultados Configuraciones & Verficacion Funcionamineto De La Red
+
+# Conclusiones
+
+
+
+# Acta de Reunión
+
+‌5 de mayo 2023: Se reunieron Juan Esteban Y Juan Sebastián para revisar el trabajo y plantear el trabajo, donde decidimos trabajar de manera independiente para poder encontrar las fallas y faltas en las configuraciones del laboratorio anterior.
+
+7 de mayo de 2023: Se reunieron Juan Esteban Y Juan Sebastián para avisar y poder comenzar a dar solución a las diferentes configuraciones en las que teníamos las respectivas fallas o problemas.
+
+8 de mayo de 2023: Se reunieron Juan Esteban Y Juan Sebastián para dar inicio a lo pedido con respecto al laboratorio 3 ya teniendo solucionado los problemas de configuración de laboratorio pasado.
+
+12 de mayo de 2023: Se reunieron Juan Esteban Y Juan Sebastián para tratar de solucionar un problema que se nos generó al tratar de configurar el protocolo de red IPSec.
+
+13 de mayo de 2023: Se reunieron Juan Esteban Y Juan Sebastián para realizar el video y su respectiva wiki e igualmente dar solución al problema con IPSec.
+
+
+## Roles ##
+
+### **Juan Esteban Villalobos Clavijo:** Elaboracion Escrito-Wiki
+### **Juan Sebastian Viracacha Suarez:** Topologia Mininet-Wiki
+
+# Referencias
+
+[1] 
+
+[2] 
+
+[3] 
