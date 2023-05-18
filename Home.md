@@ -2,11 +2,7 @@ Welcome to the Proyecto-Final-Administracion-De-Redes wiki!
 
 ### By Juan Esteban Villalobos, Juan Sebastián Viracachá
 
-## ARCHIVO 
-
-[SOLUCIÓN PACKET TRACER](https://unisabanaedu-my.sharepoint.com/:u:/g/personal/juanvirsu_unisabana_edu_co/EWwEm8Clft9Oj9wEPvKyS8QB28sPAQEJqDlMTaSE9v-FIw?e=NBO4WB)
-
-## VIDEO 
+## VIDEO
 [VIDEO SOLUCIÓN](https://youtu.be/yx4aH-78In4)
 
 # Parte 1 Elaboracion Escrito
