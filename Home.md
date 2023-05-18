@@ -133,16 +133,15 @@ Se generó la topología de red de la imagen 3 la cual se basaba en una red en l
 
 En la siguiente imagen podemos ver como los usamos para poder crear la topología de red de la primera parte:
 
-![image](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/94433515/79de71b8-fbca-4ce6-8b05-40907d609969)
+![image](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/94433515/fd62cce7-f1e7-4d4f-9674-ecbcbb59e9fc)
 
 Imagen 4: Configuracion topologia de red primera parte del proyecto.
 
 En la Imagen 4 se ve como iniciamos importando las clases que requeríamos como: Topo, Mininet, dumpNodeConncetions, entre otras, después de esto comenzamos utilizando la clase Topo para poder crear la plantilla de la topología de red y definimos dentro de esta clase el build donde comenzamos a armar la topología por lo que utilizamos el self.addHost para crear los cuatro hosts de nuestra red agregándole el nombre y la Ip que escogimos, también con el self.addSwitch agregamos el único switch de nuestra topología con su respectivo nombre y además para completar la estructura generamos las conexiones entre los Hosts y el Switch según la topología definida. Además de esto definimos un método test para escribir automáticamente todos los códigos en Mininet para hacer la validación de que todo esté funcionando de manera correcta y a partir del setLogLevel('info') para proporcionar la información más útil del test.
 
 Para poder ejecutar un archivo en Mininet es necesario utilizar el siguiente comando "sudo python3 project-1/topos/part1_2.py" este en nuetsro caso pero el nombre del proyecto y el .py cambia dependiendo del que se este usando, a contunuacion en la Imagen 5 podemos apreciar el uso de este comando.
-![image](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/94433515/630f5072-740b-4ef2-9b96-14685f2b510f)
 
-![Comando Sudo Para Ver Topologia Proyecto Redes](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/93295902/1f15db7a-0530-4e17-9b5b-bcdb98cae137)
+![image](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/94433515/bea9c5eb-44ee-4deb-8be9-2507c0d0264e)
 
 Imagen 5: Uso comando sudo para ver funcionamiento de la topologia.
 
