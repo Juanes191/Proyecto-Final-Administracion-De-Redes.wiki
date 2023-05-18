@@ -14,7 +14,7 @@ Welcome to the Proyecto-Final-Administracion-De-Redes wiki!
 
 # Parte 2 Emulacion Red Empresarial En Mininet
 
-## Primera Parte
+## Primera Parte Proyecto 1
 
 En primera intancia previo a realizar cualquier accion para comenzar con toplogias de red comandos y demas cosas relacionadas con la emulacion era necesario el poder inicializar nuestra maquina virtual de Mininet, por lo tanto tuvimos para poder hacer esto que usar el comando "vagrant up" el cual sirve para inicializar la maquina virtual (VM), esto lo podemos ver evidenciado en la imagen 1.
 
@@ -66,7 +66,7 @@ Imagen 4: Configuracion topologia de red primera parte del proyecto.
 
 En la Imagen 4 se ve como iniciamos importando las clases que requeríamos como: Topo, Mininet, dumpNodeConncetions, entre otras, después de esto comenzamos utilizando la clase Topo para poder crear la plantilla de la topología de red y definimos dentro de esta clase el build donde comenzamos a armar la topología por lo que utilizamos el self.addHost para crear los cuatro hosts de nuestra red agregándole el nombre y la Ip que escogimos, también con el self.addSwitch agregamos el único switch de nuestra topología con su respectivo nombre y además para completar la estructura generamos las conexiones entre los Hosts y el Switch según la topología definida. Además de esto definimos un método test para escribir automáticamente todos los códigos en Mininet para hacer la validación de que todo esté funcionando de manera correcta y a partir del setLogLevel('info') para proporcionar la información más útil del test.
 
-## Segunda Parte
+## Segunda Parte Proyecto 1
 
 
 
