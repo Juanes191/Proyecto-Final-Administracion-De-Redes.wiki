@@ -23,21 +23,23 @@ SDN es de suma importancia debido a que nos ofrece varias ventajas en términos 
 
 En el contexto de hoy en día las empresas buscan SDN para llevar los beneficios que este trae de la nube a la implementación y administración de redes, con la virtualización de redes, lar organizaciones dan paso a abrir la puerta a una mayor eficiencia a través de nuevas e innovadoras herramientas y tecnología, como lo es software del estilo de servicio (SaaS), infraestructura como servicio (IaaS) entre otros servicios de computación en la nube, así mismo como integrar por medio de una API con su red definida por software.
 
-**3. ¿Como funciona SDN?**
+**3. ¿Cómo funciona SDN?**
 
 En una arquitectura de red SDN típica, existe un controlador central que gestiona múltiples dispositivos de red, tales como switches y routers, los cuales se comunican con el controlador por medio de un protocolo como OpenFlow. El controlador toma todo tipo de decisiones con respecto al enrutamiento del tráfico, que políticas de seguridad aplicar además e incluyendo como configurar los dispositivos de red, ya en el caso de plano de datos, donde se da el tema de envió de paquetes se sigue las instrucciones del controlador.
 
-Es de gran ayuda tener claridad con respectó a los componentes que se utilizan para armar una red definida por software (SDN):
+Es de gran ayuda tener claridad con respecto a los componentes que se utilizan para armar una red definida por software (SDN):
 
 * Tecnologías de código abierto: Protocolos de red programables (OpenFlow), dirigen el tráfico entre dispositivos de una red SDN.
+
 * Dispositivos de red: Recibe instrucciones de los “Controladores” sobre como enrutar paquetes.
+
 * Controladores SDN: Gestionan la comunicación con las “Aplicaciones” para determinar el destino de los paquetes de datos.
+
 * Aplicaciones: Trasmiten información sobre la red o solicitudes de disponibilidad y/o asignación de recursos específicos.
 
+**4. ¿Qué tipos de SDN existen?**
 
-**4. ¿Que tipos de SDN existen?**
-
-De SDN existen varias tecnologías y enfoques, por lo que mencionaré algunos de las más conocidos o populares:
+De SDN existen varias tecnologías y enfoques, por lo que mencionaré algunos de los más conocidos o populares:
 
 * SDN basado en controlador centralizado: En este tipo, hay un controlador central el cual tiene la autoridad para tomar decisiones de control para toda la red.
 
@@ -52,14 +54,19 @@ De SDN existen varias tecnologías y enfoques, por lo que mencionaré algunos de
 La arquitectura SDN tiene muchas ventajas, en gran parte debido a la centralización del control y la gestión de la red, como las siguientes:
 
 * Facilidad control de red: La separación de las funciones de reenvío de paquetes del plano de datos permite una programación directa y un control de red más simple
+
 * Agilidad & Flexibilidad: Como SDN permite el equilibrio de carga dinámico lo que reduce la latencia y aumenta la eficiencia de la red y debido a la capa de control basada en software, existe más flexibilidad para controlar la red.
+
 * Control sobre la seguridad: SDN permite establecer políticas desde una ubicación central para determinar el control de acceso y las medidas de seguridad en toda la red.
+
 * Modernización telecomunicaciones: SDN al combinarse con máquinas virtuales de redes ayuda a los proveedores posteriormente a mejorar u escalabilidad y proporcionar la demanda de ancho de banda a los clientes.
 
 Igualmente, SDN tiene algunas limitaciones como lo son:
 
 * Rendimiento & latencia: utilizar un controlador centralizado para tomar decisiones en toda la red, puede introducirse un retardo adicional por la comunicación entre controlador y dispositivos de red.
+
 * Seguridad: Usa un controlador centralizado en la arquitectura de red puede crear nuevos puntos de ataque y aumentar la superficie de exposición.
+
 * Dependencia controladora: Si el controlador falla o se congestiona, toda la red puede verse afectada. Esto crea un único punto de fallo y una dependencia crítica en el controlador.
 
 **6. Referencias**
@@ -73,7 +80,6 @@ Igualmente, SDN tiene algunas limitaciones como lo son:
 [4] T. Nadeem, M. F. Zhani, R. Boutaba, "Software-Defined Networking: A Survey," IEEE Communications Surveys & Tutorials, vol. 17, no. 1, pp. 27-51, 2015.
 
 [5] X. Jin et al., "Software-Defined Networking (SDN): A Survey," Journal of Network and Computer Applications, vol. 60, pp. 262-277, September 2015.
-
 
 # Parte 2 Emulacion Red Empresarial En Mininet
 
