@@ -115,7 +115,7 @@ Se generó la topología de red de la imagen 3 la cual se basaba en una red en l
 
 - def build(self, n=4): Este es un método crea una plantilla que luego Mininet usa para crear la topología real.
 
-- def test():
+- def test(): Este es un metodo que nos permite realizar pruebas para validar conexiones y comunicacion dentro de la red
 
 - self.addHost:Este sirve para agregar un Host incluyendo su nombre en Topo e igualmente se le puede agregar una IP. 
 
