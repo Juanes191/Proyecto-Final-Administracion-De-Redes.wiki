@@ -22,7 +22,11 @@ En primera intancia previo a realizar cualquier accion para comenzar con toplogi
 
 Imagen 1: Uso de comando "vagrant up" para inicializar la VM 
 
-Ademas de lo anterior fue necesario elutilizar el comando "vagrant ssh" para poder conectarnos y administrar la maquina virtual a tra vez de una conexion SSH (este permite acceder a otro ordenador a través de la red, ejecutar comandos en la máquina remota y mover ficheros entre dos máquinas) ya que nos permite acceder al shell de la máquina virtual y ejecutar comandos en ella como si estuvieras trabajando directamente en ella.
+Ademas de lo anterior fue necesario el utilizar el comando "vagrant ssh" para poder conectarnos y administrar la maquina virtual a tra vez de una conexion SSH (este permite acceder a otro ordenador a través de la red, ejecutar comandos en la máquina remota y mover ficheros entre dos máquinas) ya que nos permite acceder al shell de la máquina virtual y ejecutar comandos en ella como si estuvieras trabajando directamente en ella. El uso de este comando lo podemos apreciar en la Imagen 2.
+
+![Conexion SSH Proyecto Redes](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/93295902/5046c3a3-59ca-42d7-b47c-f53ab716f545)
+
+Imagen 2: Uso de comando "vagrant ssh" para establecer la conexion por medio de SSH 
 
 ![Topologia De Red Proyecto Final](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/93295902/2d1997b6-7f6a-4be1-af6d-a4fed7075a3e) 
 
