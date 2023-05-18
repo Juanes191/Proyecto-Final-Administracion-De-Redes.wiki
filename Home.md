@@ -182,9 +182,9 @@ Imagen 9: .
 
 ![image](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/94433515/3600b492-b7f9-4162-bbf8-1b9af477ed1c)
 
-Imagen 10: Imagen validacion trafico de red en la toplogia.
+Imagen 10: Imagen validacion el flujo de red en la toplogia.
 
-En la Imagen 10 se puede apreciar 
+En la Imagen 10 se puede apreciar el flujo de red dentro del Switch teniendo presente las configuraciones que realizamos sobre el firewall solo permitiendo a las Ips que tuvieran el protocolo ARP o ICMP a la topología, por lo que como se aprecia en la imagen al hacer uso del comando "sudo python3 ~/topos/part2.py" vemos él fuljo que hubo en la red viendo cuantos paquetes lograron pasar y por cuál de los dos filtros si el de ICMP o ARP al igual que cuantos no accedieron y fueron devueltos.
 
 # Conclusiones
 
