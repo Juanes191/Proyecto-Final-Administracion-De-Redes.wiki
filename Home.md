@@ -14,7 +14,18 @@ Welcome to the Proyecto-Final-Administracion-De-Redes wiki!
 ![Topologia De Red Proyecto Final](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/93295902/2d1997b6-7f6a-4be1-af6d-a4fed7075a3e) 
 Imagen 1: Topologia De Red
 
-Se genero la topologia de red de la imagen 1 la cual se basaba en una red en la cual  
+Se genero la topologia de red de la imagen 1 la cual se basaba en una red en la que se conectan 4 host a un switch, para poder implementar esta topologia en Mininet tuvimos que hacer uso de diversos comandos como lo son:
+- Mininet:
+- Topo:
+- dumpNodeConnections:
+- def build(self, n=4):
+- def test():
+- self.addHost:
+- self.addSwitch:
+- self.addLink:
+- net.pingAll
+- net.stop
+
 
 # Parte 2 Emulacion Red Empresarial En Mininet
 
