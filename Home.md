@@ -56,13 +56,15 @@ Se generó la topología de red de la imagen 3 la cual se basaba en una red en l
 
 - setLogLevel( 'info' | 'debug' | 'output' ): Este establece el nivel de salida predeterminado de Mininet, el más recomendado es 'info', ya que proporciona información útil.
 
+- nano python3 project-1/topos/part1_2.py: Este comando sirve para poder acceder al controler y editar los archivos.
+
 En la siguiente miagen podemos ver como los usamos para poder crear la topologia de red de la primera parte:
 
 ![Configuracion Topologia De Red Proyecto Final](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/93295902/dccfa836-1cd0-48f7-830c-b3cc4b4f9396)
 
 Imagen 4: Configuracion topologia de red primera parte del proyecto.
 
-
+En la Imagen 4 se ve como iniciamos importando las clases que requeríamos como: Topo, Mininet, dumpNodeConncetions, entre otras, después de esto comenzamos utilizando la clase Topo para poder crear la plantilla de la topología de red y definimos dentro de esta clase el build donde comenzamos a armar la topología por lo que utilizamos el self.addHost para crear los cuatro hosts de nuestra red agregándole el nombre y la Ip que escogimos, también con el self.addSwitch agregamos el único switch de nuestra topología con su respectivo nombre y además para completar la estructura generamos las conexiones entre los Hosts y el Switch según la topología definida. Además de esto definimos un método test para escribir automáticamente todos los códigos en Mininet para hacer la validación de que todo esté funcionando de manera correcta y a partir del setLogLevel('info') para proporcionar la información más útil del test.
 
 ## Segunda Parte
 
