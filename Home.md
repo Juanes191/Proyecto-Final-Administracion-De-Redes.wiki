@@ -42,6 +42,7 @@ Se generó la topología de red de la imagen 1 la cual se basaba en una red en l
 En la siguiente miagen podemos ver como los usamos para poder crear la topologia de red de la primera parte:
 
 ![Configuracion Topologia De Red Proyecto Final](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/93295902/dccfa836-1cd0-48f7-830c-b3cc4b4f9396)
+
 Imagen 2: Configuracion topologia de red primera parte del proyecto.
 
 
