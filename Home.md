@@ -178,7 +178,7 @@ En al Imagen 8 podemos ver la configuracion que se realizo sobre el Firewall que
 
 ![image](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/94433515/84598646-2c7a-452e-aa2b-f730304cd79e)
 
-Imagen 9: . 
+Imagen 9: Se muestra como se inicializa el controlador con el comando " sudo python3 ~/pox/pox.py misc.a1part2controller". 
 
 ![image](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/94433515/3600b492-b7f9-4162-bbf8-1b9af477ed1c)
 
