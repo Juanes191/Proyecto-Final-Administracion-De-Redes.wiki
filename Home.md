@@ -11,8 +11,18 @@ Welcome to the Proyecto-Final-Administracion-De-Redes wiki!
 
 # Parte 1 Elaboracion Escrito
 
+Se genero la topologia de red de la imagen 1 la cual se basaba en una red en la cual  
+![Topologia De Red Proyecto Final](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/93295902/2d1997b6-7f6a-4be1-af6d-a4fed7075a3e) Imagen 1: Topologia De Red
 
 # Parte 2 Emulacion Red Empresarial En Mininet
+
+## Primera Parte
+
+
+
+## Segunda Parte
+
+
 
 # Configuraciones
 
