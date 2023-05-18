@@ -134,9 +134,9 @@ En la Imagen 4 se ve como iniciamos importando las clases que requeríamos como:
 
 Para poder ejecutar un archivo en Mininet es necesario utilizar el siguiente comando "sudo python3 project-1/topos/part1_2.py" este en nuetsro caso pero el nombre del proyecto y el .py cambia dependiendo del que se este usando, a contunuacion en la Imagen 5 podemos apreciar el uso de este comando.
 
+![Comando Sudo Para Ver Topologia Proyecto Redes](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/93295902/1f15db7a-0530-4e17-9b5b-bcdb98cae137)
 
-
-Imagen 5: Comando sudo en funcionamiento.
+Imagen 5: Uso comando sudo para ver funcionamiento de la topologia.
 
 
 ## Segunda Parte Proyecto 1
