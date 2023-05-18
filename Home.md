@@ -119,7 +119,7 @@ Se generó la topología de red de la imagen 3 la cual se basaba en una red en l
 
 - dumpNodeConnections: Este vuelca las conexiones hacia/desde un conjunto de nodos.
 
-- def build(self, n=4): Este es un método crea una plantilla que luego Mininet usa para crear la topología real.
+- def build(): Este es un método crea una plantilla que luego Mininet usa para crear la topología real.
 
 - def test(): Este es un metodo que nos permite realizar pruebas para validar conexiones y comunicacion dentro de la red
 
