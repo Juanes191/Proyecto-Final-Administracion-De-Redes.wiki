@@ -82,13 +82,13 @@ Igualmente, SDN tiene algunas limitaciones como lo son:
 
 ## Primera Parte Proyecto 1
 
-En primera intancia previo a realizar cualquier accion para comenzar con toplogias de red comandos y demas cosas relacionadas con la emulacion era necesario el poder inicializar nuestra maquina virtual de Mininet, por lo tanto tuvimos para poder hacer esto que usar el comando "vagrant up" el cual sirve para inicializar la maquina virtual (VM), esto lo podemos ver evidenciado en la imagen 1.
+En primera instancia previo a realizar cualquier acción para comenzar con topologías de red comandos y demás cosas relacionadas con la emulación era necesario el poder inicializar nuestra máquina virtual de Mininet, por lo tanto tuvimos para poder hacer esto que usar el comando "vagrant up" el cual sirve para inicializar la máquina virtual (VM), esto lo podemos ver evidenciado en la imagen 1.
 
 ![Inicializador VM Proyecto Redes](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/93295902/49c525af-f1b2-45ca-9f58-e4e9fd286421)
 
 Imagen 1: Uso de comando "vagrant up" para inicializar la VM 
 
-Ademas de lo anterior fue necesario el utilizar el comando "vagrant ssh" para poder conectarnos y administrar la maquina virtual a tra vez de una conexion SSH (este permite acceder a otro ordenador a través de la red, ejecutar comandos en la máquina remota y mover ficheros entre dos máquinas) ya que nos permite acceder al shell de la máquina virtual y ejecutar comandos en ella como si estuvieras trabajando directamente en ella. El uso de este comando lo podemos apreciar en la Imagen 2.
+Además de lo anterior fue necesario el utilizar el comando "vagrant ssh" para poder conectarnos y administrar la máquina virtual a través de una conexión SSH (este permite acceder a otro ordenador a través de la red, ejecutar comandos en la máquina remota y mover ficheros entre dos máquinas), ya que nos permite acceder al shell de la máquina virtual y ejecutar comandos en ella como si estuvieras trabajando directamente en ella. El uso de este comando lo podemos apreciar en la Imagen 2.
 
 ![Conexion SSH Proyecto Redes](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/93295902/5046c3a3-59ca-42d7-b47c-f53ab716f545)
 
