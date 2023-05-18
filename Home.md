@@ -156,18 +156,21 @@ In this part, we will provide you with the Mininet topology, part2.py, to setup 
 
 ![image](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/94433515/72d94248-d68f-498e-bc74-565a3f0faf18)
 
-Imagen 7: . 
-
-# Configuraciones
+Imagen 7:Tabla explicacion funcioanmiento Firewall. 
 
 ![image](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/94433515/d87c4015-fb7a-4e2f-b74e-c1e5e8f85c52)
 
-Imagen 8: . 
+Imagen 8: Configuraciones implemnetadas en el Firewall. 
 
-En al Imagen 8 podemos ver la configuracion que se realizo sobre el Firewall que debiamos establecer, donde el Firewala solo permitia el acceso dependiendo de los protocolos que tuvieran las IPs, fueron las siguientes:
+En al Imagen 8 podemos ver la configuracion que se realizo sobre el Firewall que debiamos establecer, donde el Firewall solo permitia el acceso dependiendo de los protocolos que tuvieran las IPs (esto se aprecia en la Imagen 7), fueron las siguientes:
 
+- La primera que se ve es la configuracion del protocolo ICMP el cual tiene el tipo = 0x0800 y tiene una prioridad de 10 dentro del firewall, a aprtir de esto solamnete deja las Ips que tienen este protocolo que se distribuya en los puertos de la red.
 
+- La segunda que se ve es la configuracion del protocolo ARP el cual tiene el tipo = 0x0806 y tiene una prioridad de 9 dentro del firewall, a aprtir de esto solamnete deja las Ips que tienen este protocolo que se distribuya en los puertos de la red.
 
+- La tercera fue un añadido el cual no permite que una Ip de tipo Ipv6 no pueda entrar en la topologia de red y se pueda distribuir en los puertos por lo que termina devolviendo la Ip.
+
+- La cuarta sirve para no permitir que una Ip de tipo Ipv4 no pueda entrar en la topologia de red y se pueda distribuir en los puertos por lo que termina devolviendo la Ip.
 
 # Resultados Configuraciones & Verficacion Funcionamineto De La Red
 
