@@ -185,9 +185,20 @@ Imagen 10: Imagen validacion el flujo de red en la toplogia.
 
 En la Imagen 10 se puede apreciar el flujo de red dentro del Switch teniendo presente las configuraciones que realizamos sobre el firewall solo permitiendo a las Ips que tuvieran el protocolo ARP o ICMP a la topología, por lo que como se aprecia en la imagen al hacer uso del comando "sudo python3 ~/topos/part2.py" vemos él fuljo que hubo en la red viendo cuantos paquetes lograron pasar y por cuál de los dos filtros si el de ICMP o ARP al igual que cuantos no accedieron y fueron devueltos.
 
-# Conclusiones
+# Conclusión
 
 
+Gracias a este proyecto, se afianzaron conceptos clave relacionados con las redes definidas por software (SDN). Se logró comprender en profundidad la arquitectura y los principios fundamentales de SDN, así como también se adquirió experiencia práctica en su configuración e implementación.
+
+Durante el desarrollo del proyecto, se exploraron y se trabajó con diversas herramientas y tecnologías. En particular, se destacan la utilización de Vagrant para crear y gestionar entornos de desarrollo virtualizados, la configuración de máquinas virtuales para simular redes complejas y la implementación de Mininet para emular topologías de red y realizar pruebas.
+
+La instalación y configuración de estas herramientas representaron un desafío en sí mismo, ya que implicaron la comprensión de sus componentes, la resolución de posibles conflictos y la garantía de su correcto funcionamiento. Sin embargo, gracias a un enfoque metódico y a la dedicación del equipo, se logró superar con éxito estos obstáculos.
+
+La culminación exitosa del proyecto no solo se limitó a la configuración y puesta en marcha de la infraestructura SDN, sino que también se logró desarrollar una solución efectiva y funcional. Se implementaron algoritmos de enrutamiento y se realizaron pruebas exhaustivas para verificar su desempeño y robustez en diferentes escenarios.
+
+Además del logro técnico, este proyecto también permitió el fortalecimiento de habilidades de trabajo en equipo, colaboración y resolución de problemas. A través de la interacción y la comunicación constante entre los miembros del equipo, se pudo compartir conocimientos, superar desafíos y alcanzar los objetivos establecidos.
+
+En resumen, este proyecto representó una oportunidad valiosa para adquirir conocimientos avanzados en redes SDN, explorar nuevas herramientas y tecnologías, así como también para demostrar la capacidad de implementar una solución eficiente y funcional. El trabajo en equipo y la dedicación demostrados durante el desarrollo del proyecto contribuyeron al logro exitoso de los objetivos propuestos.
 
 # Acta de Reunión
 
