@@ -3,7 +3,7 @@ Welcome to the Proyecto-Final-Administracion-De-Redes wiki!
 ### By Juan Esteban Villalobos, Juan Sebastián Viracachá
 
 ## VIDEO
-[VIDEO SOLUCIÓN](https://youtu.be/yx4aH-78In4)
+[VIDEO SOLUCIÓN](https://youtu.be/07O5Pay7uro)
 
 # Parte 1 Elaboracion Escrito
 
