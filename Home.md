@@ -10,7 +10,14 @@ Welcome to the Proyecto-Final-Administracion-De-Redes wiki!
 [VIDEO SOLUCIÓN](https://youtu.be/yx4aH-78In4)
 
 # Parte 1 Elaboracion Escrito
+
+
+# Parte 2 Emulacion Red Empresarial En Mininet
+
+## Primera Parte
+
 En primera intancia previo a realizar cualquier accion para comenzar con toplogias de red comandos y demas cosas relacionadas con la emulacion era necesario el poder inicializar nuestra maquina virtual de Mininet
+
 ![Topologia De Red Proyecto Final](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/93295902/2d1997b6-7f6a-4be1-af6d-a4fed7075a3e) 
 
 Imagen 3: Topologia de red primera parte del proyecto.
@@ -46,35 +53,6 @@ En la siguiente miagen podemos ver como los usamos para poder crear la topologia
 Imagen 4: Configuracion topologia de red primera parte del proyecto.
 
 
-# Parte 2 Emulacion Red Empresarial En Mininet
-
-## Primera Parte
-
-Se generó la topología de red de la imagen 1 la cual se basaba en una red en la que se conectan 4 hosts a un switch, para poder implementar esta topología en Mininet tuvimos que hacer uso de diversos comandos como lo son:
-
-- Mininet: Esta es la clase principal para crear y administrar una red.
-
-- Topo: Esta es una clase base para topologías Mininet.
-
-- dumpNodeConnections: Este vuelca las conexiones hacia/desde un conjunto de nodos.
-
-- def build(self, n=4): Este es un método crea una plantilla que luego Mininet usa para crear la topología real.
-
-- def test():
-
-- self.addHost:Este sirve para agregar un Host incluyendo su nombre en Topo e igualmente se le puede agregar una IP. 
-
-- self.addSwitch: Este sirve para agregar un Switch incluyendo su nombre en Topo 
-
-- self.addLink: Este agrega un enlace bidireccional en Topo entre los hosts y el siwtch esto a partir de nuestra topologia planteada.
-
-- net.pingAll: Este sirve para probar la conectividad al intentar que todos los nodos se hagan ping entre sí.
-
-- net.stop: Detiene la topología de red
-
-- setLogLevel( 'info' | 'debug' | 'output' ): Este establece el nivel de salida predeterminado de Mininet, el más recomendado es 'info', ya que proporciona información útil.
-
-En la siguiente miagen podemos ver como los usamos para poder crear la topologia de red de la primera parte:
 
 ## Segunda Parte
 
