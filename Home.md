@@ -10,12 +10,12 @@ Welcome to the Proyecto-Final-Administracion-De-Redes wiki!
 [VIDEO SOLUCIÓN](https://youtu.be/yx4aH-78In4)
 
 # Parte 1 Elaboracion Escrito
-
+En primera intancia previo a realizar cualquier accion para comenzar con toplogias de red comandos y demas cosas relacionadas con la emulacion era necesario el poder inicializar nuestra maquina virtual de Mininet
 ![Topologia De Red Proyecto Final](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/93295902/2d1997b6-7f6a-4be1-af6d-a4fed7075a3e) 
 
-Imagen 1: Topologia de red primera parte del proyecto.
+Imagen 3: Topologia de red primera parte del proyecto.
 
-Se generó la topología de red de la imagen 1 la cual se basaba en una red en la que se conectan 4 hosts a un switch, para poder implementar esta topología en Mininet tuvimos que hacer uso de diversos comandos como lo son:
+Se generó la topología de red de la imagen 3 la cual se basaba en una red en la que se conectan 4 hosts a un switch, para poder implementar esta topología en Mininet tuvimos que hacer uso de diversos comandos como lo son:
 
 - Mininet: Esta es la clase principal para crear y administrar una red.
 
@@ -43,7 +43,7 @@ En la siguiente miagen podemos ver como los usamos para poder crear la topologia
 
 ![Configuracion Topologia De Red Proyecto Final](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/93295902/dccfa836-1cd0-48f7-830c-b3cc4b4f9396)
 
-Imagen 2: Configuracion topologia de red primera parte del proyecto.
+Imagen 4: Configuracion topologia de red primera parte del proyecto.
 
 
 # Parte 2 Emulacion Red Empresarial En Mininet
