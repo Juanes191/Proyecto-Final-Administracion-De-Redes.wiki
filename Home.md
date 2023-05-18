@@ -79,7 +79,17 @@ Igualmente, SDN tiene algunas limitaciones como lo son:
 
 ## Primera Parte Proyecto 1
 
-En primera instancia previo a realizar cualquier acción para comenzar con topologías de red comandos y demás cosas relacionadas con la emulación era necesario el poder inicializar nuestra máquina virtual de Mininet, por lo tanto tuvimos para poder hacer esto que usar el comando "vagrant up" el cual sirve para inicializar la máquina virtual (VM), esto lo podemos ver evidenciado en la imagen 1.
+En primera instancia del proyecto teníamos que poder hacer uso de Mininet por lo que para esto tuvimos que seguir una sucesión de pasos que nos permitieron finalmente hacer uso de esta herramienta:
+
+* Primero debíamos hacer la instalación de Vagrant y a su vez si no la teníamos ya instalada debíamos instalar una VirtualBox como el proveedor de nuestra máquina virtual.
+
+* Segundo teníamos que descargar Vagrant debíamos iniciar Vagrant lo cual configuraría nuestra máquina virtual en algunos minutos.
+
+* Tercero era necesario el ejecutar Vagrant SSH en el directorio para poder establecer la conexión SSH con nuestra máquina virtual.
+
+* Cuarto validábamos que se hubiera instalado correctamente Mininet esto ejecutando "sudo mn --test pingall" dentro de la máquina virtual.
+
+Para poder inicializar nuestra máquina virtual de Mininet, tuvimos que usar el comando "vagrant up" el cual sirve para inicializar la máquina virtual (VM), esto lo podemos ver evidenciado en la imagen 1.
 
 ![Inicializador VM Proyecto Redes](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/93295902/49c525af-f1b2-45ca-9f58-e4e9fd286421)
 
