@@ -129,11 +129,12 @@ Se generó la topología de red de la imagen 3 la cual se basaba en una red en l
 
 - setLogLevel( 'info' | 'debug' | 'output' ): Este establece el nivel de salida predeterminado de Mininet, el más recomendado es 'info', ya que proporciona información útil.
 
-- nano python3 project-1/topos/part1_2.py: Este comando sirve para poder acceder al controler y editar los archivos.
+- nano python3 project-1/topos/part1_2.py: Este comando sirve para poder acceder al controller y editar los archivos.
 
-En la siguiente miagen podemos ver como los usamos para poder crear la topologia de red de la primera parte:
+En la siguiente imagen podemos ver como los usamos para poder crear la topología de red de la primera parte:
 
 ![Configuracion Topologia De Red Proyecto Final](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/93295902/dccfa836-1cd0-48f7-830c-b3cc4b4f9396)
+![image](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/94433515/79de71b8-fbca-4ce6-8b05-40907d609969)
 
 Imagen 4: Configuracion topologia de red primera parte del proyecto.
 
