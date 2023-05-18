@@ -132,6 +132,13 @@ Imagen 4: Configuracion topologia de red primera parte del proyecto.
 
 En la Imagen 4 se ve como iniciamos importando las clases que requeríamos como: Topo, Mininet, dumpNodeConncetions, entre otras, después de esto comenzamos utilizando la clase Topo para poder crear la plantilla de la topología de red y definimos dentro de esta clase el build donde comenzamos a armar la topología por lo que utilizamos el self.addHost para crear los cuatro hosts de nuestra red agregándole el nombre y la Ip que escogimos, también con el self.addSwitch agregamos el único switch de nuestra topología con su respectivo nombre y además para completar la estructura generamos las conexiones entre los Hosts y el Switch según la topología definida. Además de esto definimos un método test para escribir automáticamente todos los códigos en Mininet para hacer la validación de que todo esté funcionando de manera correcta y a partir del setLogLevel('info') para proporcionar la información más útil del test.
 
+Para poder ejecutar un archivo en Mininet es necesario utilizar el siguiente comando "sudo python3 project-1/topos/part1_2.py" este en nuetsro caso pero el nombre del proyecto y el .py cambia dependiendo del que se este usando, a contunuacion en la Imagen 5 podemos apreciar el uso de este comando.
+
+
+
+Imagen 5: Comando sudo en funcionamiento.
+
+
 ## Segunda Parte Proyecto 1
 
 
