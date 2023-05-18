@@ -148,11 +148,25 @@ Imagen 5: Uso comando sudo para ver funcionamiento de la topologia.
 
 ## Segunda Parte Proyecto 1
 
+![image](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/94433515/3ca870d1-3814-4532-ba22-c8111aad04e9)
+
+In this part, we will provide you with the Mininet topology, part2.py, to setup your network which assumes a remote controller listening on the default IP address and port number 127.0.0.1:6633. You do not need to (and should not) modify this file. The topology that this script will setup is as follows. Note that h1 and h4 are on the same subnet and a different one from h2 and h3.
+
+![image](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/94433515/72d94248-d68f-498e-bc74-565a3f0faf18)
+
 
 
 # Configuraciones
 
+![image](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/94433515/d87c4015-fb7a-4e2f-b74e-c1e5e8f85c52)
+
+
 # Resultados Configuraciones & Verficacion Funcionamineto De La Red
+
+![image](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/94433515/84598646-2c7a-452e-aa2b-f730304cd79e)
+
+
+![image](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/94433515/3600b492-b7f9-4162-bbf8-1b9af477ed1c)
 
 # Conclusiones
 
