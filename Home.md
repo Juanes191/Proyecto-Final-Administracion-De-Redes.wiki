@@ -16,7 +16,11 @@ Welcome to the Proyecto-Final-Administracion-De-Redes wiki!
 
 ## Primera Parte
 
-En primera intancia previo a realizar cualquier accion para comenzar con toplogias de red comandos y demas cosas relacionadas con la emulacion era necesario el poder inicializar nuestra maquina virtual de Mininet
+En primera intancia previo a realizar cualquier accion para comenzar con toplogias de red comandos y demas cosas relacionadas con la emulacion era necesario el poder inicializar nuestra maquina virtual de Mininet, por lo tanto tuvimos para poder hacer esto que usar el comando "vagrant up" el cual sirve para inicializar la maquina virtual (VM), esto lo podemos ver evidenciado en la imagen 1.
+
+![Inicializador VM Proyecto Redes](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/93295902/49c525af-f1b2-45ca-9f58-e4e9fd286421)
+
+Imagen 1: Uso de comando "vagrant up" para inicializar la VM 
 
 ![Topologia De Red Proyecto Final](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/93295902/2d1997b6-7f6a-4be1-af6d-a4fed7075a3e) 
 
