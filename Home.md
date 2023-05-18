@@ -7,7 +7,8 @@ Welcome to the Proyecto-Final-Administracion-De-Redes wiki!
 
 # Parte 1 Elaboracion Escrito
 
-PARADIGMAS DE REDES DEFINIDOS POR SOFTWARE “SDN”
+**PARADIGMAS DE REDES DEFINIDOS POR SOFTWARE “SDN”**
+
 Juan S. Viracacha – Juan E. Villalobos 
 
 **1. ¿Qué es SDN?**
