@@ -20,8 +20,6 @@ SDN (Software-Defined Networking) o Redes Definidas por Software se trata acerca
 
 Igualmente, SDN se basa en la separación del plano de control y el plano de datos de una red. El plano de control se refiere a la lógica y las decisiones que determinan cómo se enruta y gestiona el tráfico en la red, mientras que el plano de datos se encarga del envío de los paquetes de datos en la red. En SDN, los controladores de software actúan como el cerebro de la red, y se comunican con los dispositivos de red a través de API (interfaces de programación de aplicaciones), estas API permiten que los controladores establezcan y gestionen políticas y reglas de enrutamiento en los dispositivos de red, dirigiendo así el tráfico según los requisitos y objetivos establecidos. 
 
-Además, una de las características clave de SDN es la creación de redes virtuales superpuestas, las cuales se construyen encima de la red física subyacente y permiten la segmentación lógica de la red en múltiples dominios virtuales, cada red virtual puede tener sus propias políticas y configuraciones, lo que brinda flexibilidad y seguridad mejorada al separar el tráfico y los recursos según las necesidades específicas de las aplicaciones o usuarios.
-
 **2. ¿Por qué  es importante SDN?**
 
 SDN es de suma importancia debido a que nos ofrece varias ventajas en términos de flexibilidad, eficiencia y administración de redes. Al generar esta centralización de la que hable anteriormente, se simplifica la administración y se permite una configuración aún más rápida y dinámica de la red, en adición facilita la implementación de las políticas de seguridad y calidad de servicios y da paso a que exista una mayor adaptabilidad a las necesidades cambiantes de las aplicaciones y usuarios.
