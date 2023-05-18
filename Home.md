@@ -14,7 +14,7 @@ Welcome to the Proyecto-Final-Administracion-De-Redes wiki!
 PARADIGMAS DE REDES DEFINIDOS POR SOFTWARE “SDN”
 Juan S. Viracacha – Juan E. Villalobos 
 
-¿Qué es SDN?
+1. ¿Qué es SDN?
 
 SDN (Software-Defined Networking) o Redes Definidas por Software se trata acerca de u paradigma de diseño y también de gestión de redes de computadoras que separa el plano de control del plano de datos, este nos propone el centralizar el control de la red en u controlador el cual estaría encargado de tomar las decisiones respecto a temas como el enrutamiento y políticas de tráfico de red, todo esto en vez de usar o tener dispositivos de red con funcionalidad integrada. A partir del uso de este paradigma la infraestructura (Ti) de red se vuelve más programable y sumándole un plus se le pueden implementar políticas y configuraciones de forma más flexible y escalable lo cual nos brinda adaptabilidad, eficiencia, personalización, escalabilidad y oportunidades de experimentación y desarrollo, lo que resulta en una gestión más ágil y optimizada de la red.
 
@@ -22,52 +22,52 @@ Igualmente, SDN se basa en la separación del plano de control y el plano de dat
 
 Además, una de las características clave de SDN es la creación de redes virtuales superpuestas, las cuales se construyen encima de la red física subyacente y permiten la segmentación lógica de la red en múltiples dominios virtuales, cada red virtual puede tener sus propias políticas y configuraciones, lo que brinda flexibilidad y seguridad mejorada al separar el tráfico y los recursos según las necesidades específicas de las aplicaciones o usuarios.
 
-¿Por qué  es importante SDN?
+2. ¿Por qué  es importante SDN?
 
 SDN es de suma importancia debido a que nos ofrece varias ventajas en términos de flexibilidad, eficiencia y administración de redes. Al generar esta centralización de la que hable anteriormente, se simplifica la administración y se permite una configuración aún más rápida y dinámica de la red, en adición facilita la implementación de las políticas de seguridad y calidad de servicios y da paso a que exista una mayor adaptabilidad a las necesidades cambiantes de las aplicaciones y usuarios.
 
 En el contexto de hoy en día las empresas buscan SDN para llevar los beneficios que este trae de la nube a la implementación y administración de redes, con la virtualización de redes, lar organizaciones dan paso a abrir la puerta a una mayor eficiencia a través de nuevas e innovadoras herramientas y tecnología, como lo es software del estilo de servicio (SaaS), infraestructura como servicio (IaaS) entre otros servicios de computación en la nube, así mismo como integrar por medio de una API con su red definida por software.
 
-¿Como funciona SDN?
+3. ¿Como funciona SDN?
 
 En una arquitectura de red SDN típica, existe un controlador central que gestiona múltiples dispositivos de red, tales como switches y routers, los cuales se comunican con el controlador por medio de un protocolo como OpenFlow. El controlador toma todo tipo de decisiones con respecto al enrutamiento del tráfico, que políticas de seguridad aplicar además e incluyendo como configurar los dispositivos de red, ya en el caso de plano de datos, donde se da el tema de envió de paquetes se sigue las instrucciones del controlador.
 
 Es de gran ayuda tener claridad con respectó a los componentes que se utilizan para armar una red definida por software (SDN):
 
-Tecnologías de código abierto: Protocolos de red programables (OpenFlow), dirigen el tráfico entre dispositivos de una red SDN.
-Dispositivos de red: Recibe instrucciones de los “Controladores” sobre como enrutar paquetes.
-Controladores SDN: Gestionan la comunicación con las “Aplicaciones” para determinar el destino de los paquetes de datos.
-Aplicaciones: Trasmiten información sobre la red o solicitudes de disponibilidad y/o asignación de recursos específicos.
+* Tecnologías de código abierto: Protocolos de red programables (OpenFlow), dirigen el tráfico entre dispositivos de una red SDN.
+* Dispositivos de red: Recibe instrucciones de los “Controladores” sobre como enrutar paquetes.
+* Controladores SDN: Gestionan la comunicación con las “Aplicaciones” para determinar el destino de los paquetes de datos.
+* Aplicaciones: Trasmiten información sobre la red o solicitudes de disponibilidad y/o asignación de recursos específicos.
 
 
-¿Que tipos de SDN existen?
+4. ¿Que tipos de SDN existen?
 
 De SDN existen varias tecnologías y enfoques, por lo que mencionaré algunos de las más conocidos o populares:
 
-SDN basado en controlador centralizado: En este tipo, hay un controlador central el cual tiene la autoridad para tomar decisiones de control para toda la red.
+* SDN basado en controlador centralizado: En este tipo, hay un controlador central el cual tiene la autoridad para tomar decisiones de control para toda la red.
 
-SDN basado en controlador distribuido: En este enfoque, se hace uso de diferentes controladores los cuales están distribuidos en diferentes ubicaciones para administrar partes de la red.
+* SDN basado en controlador distribuido: En este enfoque, se hace uso de diferentes controladores los cuales están distribuidos en diferentes ubicaciones para administrar partes de la red.
 
-SDN basado en routers virtuales: Este SDN utiliza routers virtuales así mismo como máquinas virtuales para poder proporcionar una infraestructura de red flexible y escalable.
+* SDN basado en routers virtuales: Este SDN utiliza routers virtuales así mismo como máquinas virtuales para poder proporcionar una infraestructura de red flexible y escalable.
 
-SDN basado en hipervisores: En este tipo de SDN se integra tecnologías de virtualización y hace uso de hipervisores para gestionar la conectividad de red en entornos de centros de datos virtualizados.
+* SDN basado en hipervisores: En este tipo de SDN se integra tecnologías de virtualización y hace uso de hipervisores para gestionar la conectividad de red en entornos de centros de datos virtualizados.
 
-¿Cuáles son las ventajas & limitaciones de SDN?
+5. ¿Cuáles son las ventajas & limitaciones de SDN?
 
 La arquitectura SDN tiene muchas ventajas, en gran parte debido a la centralización del control y la gestión de la red, como las siguientes:
 
-Facilidad control de red: La separación de las funciones de reenvío de paquetes del plano de datos permite una programación directa y un control de red más simple
-Agilidad & Flexibilidad: Como SDN permite el equilibrio de carga dinámico lo que reduce la latencia y aumenta la eficiencia de la red y debido a la capa de control basada en software, existe más flexibilidad para controlar la red.
-Control sobre la seguridad: SDN permite establecer políticas desde una ubicación central para determinar el control de acceso y las medidas de seguridad en toda la red.
-Modernización telecomunicaciones: SDN al combinarse con máquinas virtuales de redes ayuda a los proveedores posteriormente a mejorar u escalabilidad y proporcionar la demanda de ancho de banda a los clientes.
+* Facilidad control de red: La separación de las funciones de reenvío de paquetes del plano de datos permite una programación directa y un control de red más simple
+* Agilidad & Flexibilidad: Como SDN permite el equilibrio de carga dinámico lo que reduce la latencia y aumenta la eficiencia de la red y debido a la capa de control basada en software, existe más flexibilidad para controlar la red.
+* Control sobre la seguridad: SDN permite establecer políticas desde una ubicación central para determinar el control de acceso y las medidas de seguridad en toda la red.
+* Modernización telecomunicaciones: SDN al combinarse con máquinas virtuales de redes ayuda a los proveedores posteriormente a mejorar u escalabilidad y proporcionar la demanda de ancho de banda a los clientes.
 
 Igualmente, SDN tiene algunas limitaciones como lo son:
 
-Rendimiento & latencia: utilizar un controlador centralizado para tomar decisiones en toda la red, puede introducirse un retardo adicional por la comunicación entre controlador y dispositivos de red.
-Seguridad: Usa un controlador centralizado en la arquitectura de red puede crear nuevos puntos de ataque y aumentar la superficie de exposición.
-Dependencia controladora: Si el controlador falla o se congestiona, toda la red puede verse afectada. Esto crea un único punto de fallo y una dependencia crítica en el controlador.
+* Rendimiento & latencia: utilizar un controlador centralizado para tomar decisiones en toda la red, puede introducirse un retardo adicional por la comunicación entre controlador y dispositivos de red.
+* Seguridad: Usa un controlador centralizado en la arquitectura de red puede crear nuevos puntos de ataque y aumentar la superficie de exposición.
+* Dependencia controladora: Si el controlador falla o se congestiona, toda la red puede verse afectada. Esto crea un único punto de fallo y una dependencia crítica en el controlador.
 
-Referencias
+6. Referencias
 
 [1] L. Zhou, M. Dong, "Software-Defined Networking (SDN) and Network Function Virtualization (NFV) for Future Internet: A Review," Journal of Network and Computer Applications, vol. 86, pp. 14-28, March 2017.
 
