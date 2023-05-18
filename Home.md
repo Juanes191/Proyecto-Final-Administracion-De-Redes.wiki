@@ -153,8 +153,7 @@ Imagen 5: Uso comando sudo para ver funcionamiento de la topologia.
 Imagen 6: Topologia de red segunda parte del Proyecto 1. 
 
 En esta segunda parte del Proyecto 1 lo que hicimos fue utilizar la topologia de la parte 1 del proyecto 1 pero incluyendo dentro de la topologia un controlador dentro del cual debiamos configurar un Firewall que mas adelante entramos en detalle, esto para poder admistrar el flujo de paquetes dentro de la topologia de red.
-
-In this part, we will provide you with the Mininet topology, part2.py, to setup your network which assumes a remote controller listening on the default IP address and port number 127.0.0.1:6633. You do not need to (and should not) modify this file. The topology that this script will setup is as follows. Note that h1 and h4 are on the same subnet and a different one from h2 and h3.
+El repositorio proporcionaba la topología de Mininet, part2.py, para configurar su red que asume un controlador remoto que escucha en la dirección IP predeterminada y el número de puerto 127.0.0.1:6633. No necesita (y no debe) modificar este archivo. La topología que configurará este script es la siguiente. Tenga en cuenta que h1 y h4 están en la misma subred y en una diferente de h2 y h3.
 
 ![image](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/94433515/72d94248-d68f-498e-bc74-565a3f0faf18)
 
@@ -209,8 +208,8 @@ En la Imagen 10 se puede apreciar el flujo de red dentro del Switch teniendo pre
 
 # Referencias
 
-[1] 
+[1] Courses.cs.washington.edu, "CSEP 561: Advanced Operating Systems - Project 1," 2022. [Online]. Available: https://courses.cs.washington.edu/courses/csep561/22sp/projects/project1/. [Accessed: May 15, 2023]. 
 
-[2] 
+[2] Gitlab.cs.washington.edu, "Mininet Environment - CSEP 561," [Online]. Available: https://gitlab.cs.washington.edu/561p-course-staff/mininet-environment. [Accessed: May 14, 2023].
 
-[3] 
+[3] Noxrepo.github.io, "POX Documentation," [Online]. Available: https://noxrepo.github.io/pox-doc/html/. [Accessed: May 15, 2023]
