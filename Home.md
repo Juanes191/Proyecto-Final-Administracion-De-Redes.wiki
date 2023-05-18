@@ -11,6 +11,9 @@ Welcome to the Proyecto-Final-Administracion-De-Redes wiki!
 
 # Parte 1 Elaboracion Escrito
 
+![Topologia De Red Proyecto Final](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/93295902/2d1997b6-7f6a-4be1-af6d-a4fed7075a3e) 
+Imagen 1: Topologia de red primera parte del proyecto.
+
 Se generó la topología de red de la imagen 1 la cual se basaba en una red en la que se conectan 4 hosts a un switch, para poder implementar esta topología en Mininet tuvimos que hacer uso de diversos comandos como lo son:
 
 - Mininet: Esta es la clase principal para crear y administrar una red.
@@ -36,11 +39,6 @@ Se generó la topología de red de la imagen 1 la cual se basaba en una red en l
 - setLogLevel( 'info' | 'debug' | 'output' ): Este establece el nivel de salida predeterminado de Mininet, el más recomendado es 'info', ya que proporciona información útil.
 
 En la siguiente miagen podemos ver como los usamos para poder crear la topologia de red de la primera parte:
-
-![Topologia De Red Proyecto Final](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/93295902/2d1997b6-7f6a-4be1-af6d-a4fed7075a3e) 
-Imagen 1: Topologia de red primera parte del proyecto.
-
-
 
 ![Configuracion Topologia De Red Proyecto Final](https://github.com/Juanes191/Proyecto-Final-Administracion-De-Redes/assets/93295902/dccfa836-1cd0-48f7-830c-b3cc4b4f9396)
 Imagen 2: Configuracion topologia de red primera parte del proyecto.
